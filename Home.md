@@ -4,6 +4,6 @@ About Google-Google-Cloud-Note wiki!
 
 # [Cloud Digital Leader Certification](https://github.com/Lin610313/Google-Google-Cloud-Note/wiki/2Cloud-Digital-Leader-Certification)
 
-# [生成式AI領導者課程]()
+# [生成式AI領導者課程](https://github.com/Lin610313/Google-Google-Cloud-Note/wiki/3%E7%94%9F%E6%88%90%E5%BC%8FAI%E9%A0%98%E5%B0%8E%E8%80%85%E8%AA%B2%E7%A8%8B)
 
 # [生成式AI開發者入門課程]()
